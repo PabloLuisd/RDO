@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111827;
+    color:#fff;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+h5, label{
+    color:#b8b8b8;
+}
+
+.formulario{
+    background:#1f2937;
+    border:none;
+    border-radius:15px;
+}
+
+.titulo{
+    font-weight:700;
+    color:#fff;
+}
+
+.subtitulo{
+    color:#b8b8b8;
+    font-size:.9rem;
+}
+
+.form-label{
+    color:#b8b8b8;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.form-control{
+    background:#2b3648;
+    color:white;
+    border:1px solid #46546b;
+}
+
+.form-control:focus{
+    background:#2b3648;
+    color:white;
+    border-color:#0d6efd;
+    box-shadow:none;
+}
+
+.form-control::placeholder{
+    color:#a5a5a5;
+}
+
+.secao{
+    margin-top:25px;
+}
+
+.titulo-secao{
+    background:#0d6efd;
+    color:white;
+    padding:12px 15px;
+    border-radius:8px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+#listaEquipe{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.membro{
+    background:#273344;
+    border:1px solid #3b4b61;
+    border-radius:10px;
+    padding:15px;
+}
+
+.membro h5{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.btn-success{
+    background:#198754;
+    border:none;
+}
+
+.btn-success:hover{
+    background:#157347;
+}
+
+.btn-danger{
+    margin-top:15px;
+}
+
+input[type="time"]{
+    color:white;
+}
+
+textarea{
+    resize:none;
+}
+
+@media(max-width:768px){
+
+    .titulo{
+        font-size:24px;
+    }
+
+    .titulo-secao{
+        font-size:15px;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+}
